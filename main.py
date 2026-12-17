@@ -139,6 +139,8 @@ def solve(n, grid, cons):
                 if best_key is None or key < best_key:
                     best_key = key
                     best = i
+                    if c == 2 and degree[i] >= 2:
+                        break
         if best < 0:
             return dom
         d = dom[best]
